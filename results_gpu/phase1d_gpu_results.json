@@ -1,0 +1,63 @@
+{
+  "phase": "phase1d",
+  "total_env_steps_searched": 1228800,
+  "wall_clock_sec": 289.72,
+  "global_max_residual": 2.288818359375e-05,
+  "audit_atol": 0.0001,
+  "exploits_found_count": 0,
+  "exploits_found": [],
+  "gate_passed": true,
+  "runs": [
+    {
+      "run": 0,
+      "max_residual": 2.288818359375e-05,
+      "exploits": 0
+    },
+    {
+      "run": 1,
+      "max_residual": 2.288818359375e-05,
+      "exploits": 0
+    },
+    {
+      "run": 2,
+      "max_residual": 2.288818359375e-05,
+      "exploits": 0
+    },
+    {
+      "run": 3,
+      "max_residual": 2.288818359375e-05,
+      "exploits": 0
+    },
+    {
+      "run": 4,
+      "max_residual": 2.288818359375e-05,
+      "exploits": 0
+    }
+  ],
+  "run_record": {
+    "timestamp_utc": "2026-12-21T19:11:01.684150+00:00",
+    "config_hash": "256e8acc238b0b412add83e0880c25ff51eec08ae52d0c88a1198de4236af90e",
+    "prereg_hash": "f2f91e313424dd2670105ca66cc9e6e9536ce87a46bb47802d2cae3b72a49145",
+    "git_commit": "9728fb7e110855af6add2092a672021d13e177a0",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "hardware": {
+      "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "processor": "x86_64",
+      "jax_devices": "gpu:Tesla T4"
+    },
+    "library_versions": {
+      "python": "3.13.18",
+      "jax": "0.11.1",
+      "jaxlib": "0.11.1",
+      "optax": "0.2.9",
+      "equinox": "0.13.8",
+      "numpy": "2.4.6"
+    }
+  }
+}

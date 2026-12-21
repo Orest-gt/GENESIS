@@ -1,0 +1,8 @@
+{
+  "env": "Craftax-Classic",
+  "device": "cuda:0",
+  "num_envs": 256,
+  "num_steps": 200,
+  "wall_sec": 40.70366610399992,
+  "steps_per_sec": 1257.8719535773857
+}

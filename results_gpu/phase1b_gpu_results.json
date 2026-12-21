@@ -1,0 +1,261 @@
+{
+  "phase": "phase1b",
+  "seeds": 20,
+  "total_wall_clock_sec": 2168.04,
+  "conditions": {
+    "plain_backprop": {
+      "wall_clock_sec": 264.46,
+      "n_seeds": 20,
+      "late_probe_speed_ci": {
+        "estimate": 0.6858333736658097,
+        "low": 0.6718750416859984,
+        "high": 0.7002135831117631,
+        "level": 0.95,
+        "n": 20
+      },
+      "early_probe_retention_ci": {
+        "estimate": 0.22625001296401023,
+        "low": 0.18458334574475885,
+        "high": 0.2687500149197876,
+        "level": 0.95,
+        "n": 20
+      },
+      "dead_unit_fraction_ci": {
+        "estimate": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "level": 0.95,
+        "n": 20
+      },
+      "effective_feature_rank_ci": {
+        "estimate": 35.633374786376955,
+        "low": 35.373610172271725,
+        "high": 35.879768347740175,
+        "level": 0.95,
+        "n": 20
+      }
+    },
+    "plus_reinit": {
+      "wall_clock_sec": 504.76,
+      "n_seeds": 20,
+      "late_probe_speed_ci": {
+        "estimate": 0.6843750402331352,
+        "low": 0.66958337277174,
+        "high": 0.6997969197109342,
+        "level": 0.95,
+        "n": 20
+      },
+      "early_probe_retention_ci": {
+        "estimate": 0.22500001415610313,
+        "low": 0.18541667832061648,
+        "high": 0.26625001655891534,
+        "level": 0.95,
+        "n": 20
+      },
+      "dead_unit_fraction_ci": {
+        "estimate": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "level": 0.95,
+        "n": 20
+      },
+      "effective_feature_rank_ci": {
+        "estimate": 35.58996086120605,
+        "low": 35.40572912693024,
+        "high": 35.78100132465363,
+        "level": 0.95,
+        "n": 20
+      }
+    },
+    "plus_consolidation": {
+      "wall_clock_sec": 273.43,
+      "n_seeds": 20,
+      "late_probe_speed_ci": {
+        "estimate": 0.6858333736658097,
+        "low": 0.6704167112708092,
+        "high": 0.7016667053475976,
+        "level": 0.95,
+        "n": 20
+      },
+      "early_probe_retention_ci": {
+        "estimate": 0.22708334773778915,
+        "low": 0.18625001234933733,
+        "high": 0.2695833504386246,
+        "level": 0.95,
+        "n": 20
+      },
+      "dead_unit_fraction_ci": {
+        "estimate": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "level": 0.95,
+        "n": 20
+      },
+      "effective_feature_rank_ci": {
+        "estimate": 34.90772190093994,
+        "low": 34.67549793720245,
+        "high": 35.136325349807734,
+        "level": 0.95,
+        "n": 20
+      }
+    },
+    "plus_replay": {
+      "wall_clock_sec": 372.29,
+      "n_seeds": 20,
+      "late_probe_speed_ci": {
+        "estimate": 0.691666702926159,
+        "low": 0.6733281579986214,
+        "high": 0.7106250375509262,
+        "level": 0.95,
+        "n": 20
+      },
+      "early_probe_retention_ci": {
+        "estimate": 0.23375001437962056,
+        "low": 0.19165626058354976,
+        "high": 0.2762500160280615,
+        "level": 0.95,
+        "n": 20
+      },
+      "dead_unit_fraction_ci": {
+        "estimate": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "level": 0.95,
+        "n": 20
+      },
+      "effective_feature_rank_ci": {
+        "estimate": 35.37477340698242,
+        "low": 35.09343398571014,
+        "high": 35.63543868541718,
+        "level": 0.95,
+        "n": 20
+      }
+    },
+    "full_controller_arm_s": {
+      "wall_clock_sec": 633.52,
+      "n_seeds": 20,
+      "late_probe_speed_ci": {
+        "estimate": 0.6945833697915077,
+        "low": 0.6735417052358389,
+        "high": 0.7166667059063911,
+        "level": 0.95,
+        "n": 20
+      },
+      "early_probe_retention_ci": {
+        "estimate": 0.2275000110268593,
+        "low": 0.18791667594574393,
+        "high": 0.26791667976416644,
+        "level": 0.95,
+        "n": 20
+      },
+      "dead_unit_fraction_ci": {
+        "estimate": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "level": 0.95,
+        "n": 20
+      },
+      "effective_feature_rank_ci": {
+        "estimate": 35.029852104187015,
+        "low": 34.7880465221405,
+        "high": 35.26954488754272,
+        "level": 0.95,
+        "n": 20
+      }
+    },
+    "recurrent_only_arm_m": {
+      "wall_clock_sec": 119.52,
+      "n_seeds": 20,
+      "late_probe_speed_ci": {
+        "estimate": 0.5200000278651714,
+        "low": 0.5035416945442558,
+        "high": 0.5387552441470325,
+        "level": 0.95,
+        "n": 20
+      },
+      "early_probe_retention_ci": {
+        "estimate": 0.2458333484828472,
+        "low": 0.21665626177564268,
+        "high": 0.2770833492465317,
+        "level": 0.95,
+        "n": 20
+      },
+      "dead_unit_fraction_ci": {
+        "estimate": 0.0,
+        "low": 0.0,
+        "high": 0.0,
+        "level": 0.95,
+        "n": 20
+      },
+      "effective_feature_rank_ci": {
+        "estimate": 16.50712208747864,
+        "low": 16.40040843963623,
+        "high": 16.607029736042023,
+        "level": 0.95,
+        "n": 20
+      }
+    }
+  },
+  "arm_s_vs_plain": {
+    "late_probe_speed_diff_ci": {
+      "estimate": 0.008749996125698045,
+      "low": -0.016041673757135867,
+      "high": 0.03458333019167185,
+      "level": 0.95,
+      "n": 20
+    },
+    "late_probe_speed_hedges_g": 0.1991036181580718,
+    "early_probe_retention_diff_ci": {
+      "estimate": 0.0012499980628490615,
+      "low": -0.058750002188608055,
+      "high": 0.059166668010875584,
+      "level": 0.95,
+      "n": 20
+    },
+    "early_probe_retention_hedges_g": 0.012692152282082028,
+    "beats_on_late_plasticity": false,
+    "beats_on_early_retention": false,
+    "gate_passed_strict_both_axes": false
+  },
+  "run_record": {
+    "timestamp_utc": "2026-12-21T19:06:08.171060+00:00",
+    "config_hash": "b6f3ab3935d30a76ac9fff2be1baab7dd0836faa78a54cae36cb6a2c6d1da2e2",
+    "prereg_hash": "f691a96108a1e26e2311621bb7da66b2b29271cb16424620a4f61362ac3647cd",
+    "git_commit": "9728fb7e110855af6add2092a672021d13e177a0",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "hardware": {
+      "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "processor": "x86_64",
+      "jax_devices": "gpu:Tesla T4"
+    },
+    "library_versions": {
+      "python": "3.13.18",
+      "jax": "0.11.1",
+      "jaxlib": "0.11.1",
+      "optax": "0.2.9",
+      "equinox": "0.13.8",
+      "numpy": "2.4.6"
+    }
+  }
+}

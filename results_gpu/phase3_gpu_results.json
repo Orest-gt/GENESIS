@@ -1,0 +1,89 @@
+{
+  "phase": "phase3",
+  "scale_note": "Tier A/pilot abstract parameter-space simulation. Tier C cluster run & OMNI-EPIC code-gen require independent safety review (Part 4).",
+  "runs": 10,
+  "wall_clock_sec": 2.08,
+  "conditions": {
+    "fixed_procedural_control": {
+      "final_annecs_ci": {
+        "estimate": 172.8,
+        "low": 169.7,
+        "high": 176.1,
+        "level": 0.95,
+        "n": 10
+      },
+      "novelty_last10_ci": {
+        "estimate": 1.6926668977737425,
+        "low": 1.6308175470232966,
+        "high": 1.755254964798689,
+        "level": 0.95,
+        "n": 10
+      },
+      "plateau_gen_ci": {
+        "estimate": 200.0,
+        "low": 200.0,
+        "high": 200.0,
+        "level": 0.95,
+        "n": 10
+      },
+      "safety_violations": 0
+    },
+    "poet_accel_coevolution": {
+      "final_annecs_ci": {
+        "estimate": 176.1,
+        "low": 173.6,
+        "high": 178.2,
+        "level": 0.95,
+        "n": 10
+      },
+      "novelty_last10_ci": {
+        "estimate": 4.748487102985382,
+        "low": 4.337339165568352,
+        "high": 5.210722335636617,
+        "level": 0.95,
+        "n": 10
+      },
+      "plateau_gen_ci": {
+        "estimate": 200.0,
+        "low": 200.0,
+        "high": 200.0,
+        "level": 0.95,
+        "n": 10
+      },
+      "safety_violations": 0
+    }
+  },
+  "runs_coevolution_beat_control": 7,
+  "gate_passed_pilot": true,
+  "run_record": {
+    "timestamp_utc": "2026-12-21T19:11:09.010434+00:00",
+    "config_hash": "8a7f71e8b3e37c67eb331ba7cf92515044add6b932ba0a9976abaffddf562006",
+    "prereg_hash": "bf746b3cd14585470a39f84a1c8ed6cd51f6bb9cc280bd064fd216e50deedaab",
+    "git_commit": "9728fb7e110855af6add2092a672021d13e177a0",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "hardware": {
+      "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+      "processor": "x86_64",
+      "jax_devices": "gpu:Tesla T4"
+    },
+    "library_versions": {
+      "python": "3.13.18",
+      "jax": "0.11.1",
+      "jaxlib": "0.11.1",
+      "optax": "0.2.9",
+      "equinox": "0.13.8",
+      "numpy": "2.4.6"
+    }
+  }
+}
