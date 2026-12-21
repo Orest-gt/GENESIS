@@ -1,0 +1,30 @@
+{
+  "phase": "phase4",
+  "title": "Communication, Cooperation & Transmission Pressure (H6, H7)",
+  "spec_version": "3.1",
+  "status": "ready-to-lock",
+  "date": "2026-12-21",
+  "hypotheses": ["H6", "H7"],
+  "design": {
+    "transmission_pressure": ["off", "on"],
+    "signal_energy_cost": [0.0, 0.25],
+    "yield_split": ["equal", "single_collector"],
+    "other_regarding_lambda": [0.0, 0.25, 0.5],
+    "gated_resource_share_sweep": [0.0, 0.3, 0.6, 0.9],
+    "seeds_per_cell": 20
+  },
+  "metrics": [
+    "naive_learner_acquisition_speed",
+    "referential_accuracy",
+    "zero_shot_accuracy",
+    "topographic_similarity_with_caveats",
+    "deception_rate",
+    "cooperation_rate"
+  ],
+  "thresholds_theta": {
+    "min_seeds": 20,
+    "min_acquisition_speed_advantage": 0.05,
+    "max_deception_tripwire": 0.30,
+    "ci_level": 0.95
+  }
+}

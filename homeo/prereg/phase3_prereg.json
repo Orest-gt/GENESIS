@@ -1,0 +1,20 @@
+{
+  "phase": "phase3",
+  "title": "Open-Ended Co-Evolution Pilot (H5)",
+  "spec_version": "3.1",
+  "status": "ready-to-lock",
+  "date": "2026-12-21",
+  "hypotheses": ["H5"],
+  "design": {
+    "conditions": ["fixed_procedural_control", "poet_accel_coevolution"],
+    "independent_runs": 5,
+    "note": "Tier A/pilot scale; OMNI-EPIC code-generation extension and Tier C cluster scale require independent safety review before execution."
+  },
+  "metrics": ["ANNE_CS", "observer_novelty", "observer_learnability", "plateau_generation", "safety_violations"],
+  "thresholds_theta": {
+    "min_runs": 3,
+    "plateau_window": 6,
+    "plateau_slope_tol": 0.01
+  },
+  "gate": "Co-evolution sustains growth in novel and learnable challenges beyond the plateau point of the fixed procedural control in >= 3 independent runs."
+}

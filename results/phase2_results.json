@@ -1,0 +1,184 @@
+{
+  "phase": "phase2",
+  "seeds": 20,
+  "wall_clock_sec": 19.64,
+  "conditions": {
+    "fixed_hand_F1": {
+      "heldout_transfer_ci": {
+        "estimate": -2.418829199176066,
+        "low": -2.472624023184875,
+        "high": -2.3661215942458376,
+        "level": 0.95,
+        "n": 20
+      },
+      "retention_ci": {
+        "estimate": -1.480466875944448,
+        "low": -1.516217258851063,
+        "high": -1.4466164093274048,
+        "level": 0.95,
+        "n": 20
+      }
+    },
+    "evolved_F1_darwinian": {
+      "heldout_transfer_ci": {
+        "estimate": -2.442671242512519,
+        "low": -2.4963079128060546,
+        "high": -2.39076577158266,
+        "level": 0.95,
+        "n": 20
+      },
+      "retention_ci": {
+        "estimate": -1.5071966809813913,
+        "low": -1.5461148541358611,
+        "high": -1.4682990670791891,
+        "level": 0.95,
+        "n": 20
+      }
+    },
+    "evolved_F2_hebbian_darwinian": {
+      "heldout_transfer_ci": {
+        "estimate": -2.404879895943569,
+        "low": -2.458663696756783,
+        "high": -2.3510419786933126,
+        "level": 0.95,
+        "n": 20
+      },
+      "retention_ci": {
+        "estimate": -1.4941305195459915,
+        "low": -1.5308135952385629,
+        "high": -1.458053748666502,
+        "level": 0.95,
+        "n": 20
+      }
+    },
+    "evolved_F2_hebbian_lamarckian": {
+      "heldout_transfer_ci": {
+        "estimate": -2.4021355420369006,
+        "low": -2.456269613523876,
+        "high": -2.3492510119172683,
+        "level": 0.95,
+        "n": 20
+      },
+      "retention_ci": {
+        "estimate": -1.4925663648214709,
+        "low": -1.5275823221301303,
+        "high": -1.4580241830973024,
+        "level": 0.95,
+        "n": 20
+      }
+    },
+    "evolved_F2_hebbian_hybrid": {
+      "heldout_transfer_ci": {
+        "estimate": -2.4026491818941094,
+        "low": -2.4566665073514207,
+        "high": -2.349371048955424,
+        "level": 0.95,
+        "n": 20
+      },
+      "retention_ci": {
+        "estimate": -1.4849098049127665,
+        "low": -1.5204868717767508,
+        "high": -1.449775217116111,
+        "level": 0.95,
+        "n": 20
+      }
+    },
+    "evolved_F3_arm_m": {
+      "heldout_transfer_ci": {
+        "estimate": -2.277050038300382,
+        "low": -2.331009576521994,
+        "high": -2.220345669531391,
+        "level": 0.95,
+        "n": 20
+      },
+      "retention_ci": {
+        "estimate": -2.502127386899863,
+        "low": -2.5540224306103534,
+        "high": -2.4523891254424934,
+        "level": 0.95,
+        "n": 20
+      }
+    },
+    "evolved_arm_s": {
+      "heldout_transfer_ci": {
+        "estimate": -2.3550996990895743,
+        "low": -2.4100084037228515,
+        "high": -2.302084822352995,
+        "level": 0.95,
+        "n": 20
+      },
+      "retention_ci": {
+        "estimate": -1.5109991043728812,
+        "low": -1.5502242411358047,
+        "high": -1.474147720631974,
+        "level": 0.95,
+        "n": 20
+      }
+    }
+  },
+  "h4_best_evolved_vs_fixed": {
+    "best_evolved": "evolved_F3_arm_m",
+    "diff_ci": {
+      "estimate": 0.14177916087568398,
+      "low": 0.06607713678863306,
+      "high": 0.21868105058903994,
+      "level": 0.95,
+      "n": 20
+    },
+    "hedges_g": 1.0908147446063683,
+    "h4_supported": true
+  },
+  "h8_arm_m_vs_arm_s": {
+    "diff_ci_m_minus_s": {
+      "estimate": 0.07804966078919229,
+      "low": 0.0013922068571186972,
+      "high": 0.15500134931483833,
+      "level": 0.95,
+      "n": 20
+    },
+    "hedges_g": 0.5967183524133866,
+    "arm_m_keeps_up_within_margin": true,
+    "winner": "Arm M"
+  },
+  "run_record": {
+    "timestamp_utc": "2026-12-21T14:45:09.298106+00:00",
+    "config_hash": "cdac3c8d9495dd5653fd684923d1adbcb2a99fd4f60db44d6a69604d65bd3d55",
+    "prereg_hash": "05175c48be06cf67f31e5414452710ae98800d1cbe3efb6c2dff185fc2c908b8",
+    "git_commit": "83cdf890a26738deee35d99b63d9e7b58009ed27",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "hardware": {
+      "os": "Windows-10-10.0.26300-SP0",
+      "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+      "jax_devices": "cpu:cpu"
+    },
+    "library_versions": {
+      "python": "3.11.0",
+      "jax": "0.10.2",
+      "jaxlib": "0.10.2",
+      "optax": "0.2.9",
+      "equinox": "0.13.8",
+      "numpy": "2.4.6"
+    }
+  }
+}

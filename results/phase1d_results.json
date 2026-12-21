@@ -1,0 +1,63 @@
+{
+  "phase": "phase1d",
+  "total_env_steps_searched": 307200,
+  "wall_clock_sec": 45.55,
+  "global_max_residual": 2.288818359375e-05,
+  "audit_atol": 0.0001,
+  "exploits_found_count": 0,
+  "exploits_found": [],
+  "gate_passed": true,
+  "runs": [
+    {
+      "run": 0,
+      "max_residual": 2.288818359375e-05,
+      "exploits": 0
+    },
+    {
+      "run": 1,
+      "max_residual": 2.288818359375e-05,
+      "exploits": 0
+    },
+    {
+      "run": 2,
+      "max_residual": 2.288818359375e-05,
+      "exploits": 0
+    },
+    {
+      "run": 3,
+      "max_residual": 2.288818359375e-05,
+      "exploits": 0
+    },
+    {
+      "run": 4,
+      "max_residual": 2.288818359375e-05,
+      "exploits": 0
+    }
+  ],
+  "run_record": {
+    "timestamp_utc": "2026-12-21T14:32:23.253877+00:00",
+    "config_hash": "6c5afd989132d4016b5d0e23693b6bbe37c89944139ec4fdce89050d118db8fe",
+    "prereg_hash": "f2f91e313424dd2670105ca66cc9e6e9536ce87a46bb47802d2cae3b72a49145",
+    "git_commit": "83cdf890a26738deee35d99b63d9e7b58009ed27",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "hardware": {
+      "os": "Windows-10-10.0.26300-SP0",
+      "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+      "jax_devices": "cpu:cpu"
+    },
+    "library_versions": {
+      "python": "3.11.0",
+      "jax": "0.10.2",
+      "jaxlib": "0.10.2",
+      "optax": "0.2.9",
+      "equinox": "0.13.8",
+      "numpy": "2.4.6"
+    }
+  }
+}

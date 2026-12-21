@@ -1,0 +1,84 @@
+{
+  "phase": "phase3",
+  "scale_note": "Tier A/pilot abstract parameter-space simulation. Tier C cluster run & OMNI-EPIC code-gen require independent safety review (Part 4).",
+  "runs": 5,
+  "wall_clock_sec": 0.05,
+  "conditions": {
+    "fixed_procedural_control": {
+      "final_annecs_ci": {
+        "estimate": 32.8,
+        "low": 31.2,
+        "high": 34.0,
+        "level": 0.95,
+        "n": 5
+      },
+      "novelty_last10_ci": {
+        "estimate": 1.6549125623703005,
+        "low": 1.5879805421829225,
+        "high": 1.7219105329513553,
+        "level": 0.95,
+        "n": 5
+      },
+      "plateau_gen_ci": {
+        "estimate": 35.0,
+        "low": 35.0,
+        "high": 35.0,
+        "level": 0.95,
+        "n": 5
+      },
+      "safety_violations": 0
+    },
+    "poet_accel_coevolution": {
+      "final_annecs_ci": {
+        "estimate": 30.0,
+        "low": 28.8,
+        "high": 31.2,
+        "level": 0.95,
+        "n": 5
+      },
+      "novelty_last10_ci": {
+        "estimate": 2.8885694885253903,
+        "low": 2.5365796756744388,
+        "high": 3.253083603382111,
+        "level": 0.95,
+        "n": 5
+      },
+      "plateau_gen_ci": {
+        "estimate": 35.0,
+        "low": 35.0,
+        "high": 35.0,
+        "level": 0.95,
+        "n": 5
+      },
+      "safety_violations": 0
+    }
+  },
+  "runs_coevolution_beat_control": 0,
+  "gate_passed_pilot": false,
+  "run_record": {
+    "timestamp_utc": "2026-12-21T14:45:13.138799+00:00",
+    "config_hash": "7bd8760e7a53ea31372bbe53624a33e32d41b880b218acccf43b2fae85ac76ca",
+    "prereg_hash": "bf746b3cd14585470a39f84a1c8ed6cd51f6bb9cc280bd064fd216e50deedaab",
+    "git_commit": "83cdf890a26738deee35d99b63d9e7b58009ed27",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "hardware": {
+      "os": "Windows-10-10.0.26300-SP0",
+      "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+      "jax_devices": "cpu:cpu"
+    },
+    "library_versions": {
+      "python": "3.11.0",
+      "jax": "0.10.2",
+      "jaxlib": "0.10.2",
+      "optax": "0.2.9",
+      "equinox": "0.13.8",
+      "numpy": "2.4.6"
+    }
+  }
+}

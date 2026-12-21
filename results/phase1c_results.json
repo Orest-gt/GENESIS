@@ -1,0 +1,222 @@
+{
+  "phase": "phase1c",
+  "seeds": 20,
+  "target_params": 1200,
+  "total_wall_clock_sec": 311.74,
+  "matched_backbones": {
+    "gru": {
+      "hidden_dim": 18,
+      "param_count": 1171
+    },
+    "cfc": {
+      "hidden_dim": 16,
+      "param_count": 1233
+    },
+    "ltc": {
+      "hidden_dim": 32,
+      "param_count": 1217
+    },
+    "diag_ssm": {
+      "hidden_dim": 32,
+      "param_count": 1217
+    }
+  },
+  "tasks": {
+    "regular_timing": {
+      "gru": {
+        "r2_ci": {
+          "estimate": 0.8362536996603012,
+          "low": 0.8184820967912674,
+          "high": 0.8516374753415584,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1171,
+        "hidden_dim": 18,
+        "wall_clock_sec": 25.23
+      },
+      "cfc": {
+        "r2_ci": {
+          "estimate": 0.5128176684491337,
+          "low": 0.41698100569657987,
+          "high": 0.5991598029900342,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1233,
+        "hidden_dim": 16,
+        "wall_clock_sec": 26.75
+      },
+      "ltc": {
+        "r2_ci": {
+          "estimate": 0.07048905417323112,
+          "low": 0.03774108403129504,
+          "high": 0.10227200885768979,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1217,
+        "hidden_dim": 32,
+        "wall_clock_sec": 34.44
+      },
+      "diag_ssm": {
+        "r2_ci": {
+          "estimate": 0.5121937185525894,
+          "low": 0.4622534773498774,
+          "high": 0.5561093160137535,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1217,
+        "hidden_dim": 32,
+        "wall_clock_sec": 18.83
+      }
+    },
+    "irregular_async_timing": {
+      "gru": {
+        "r2_ci": {
+          "estimate": 0.979419806599617,
+          "low": 0.9758552967756987,
+          "high": 0.9825244487822056,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1171,
+        "hidden_dim": 18,
+        "wall_clock_sec": 22.34
+      },
+      "cfc": {
+        "r2_ci": {
+          "estimate": 0.9508532166481019,
+          "low": 0.9434695933759213,
+          "high": 0.9577140113711357,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1233,
+        "hidden_dim": 16,
+        "wall_clock_sec": 26.27
+      },
+      "ltc": {
+        "r2_ci": {
+          "estimate": 0.7089246392250061,
+          "low": 0.6866583932191134,
+          "high": 0.7306322100013495,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1217,
+        "hidden_dim": 32,
+        "wall_clock_sec": 30.51
+      },
+      "diag_ssm": {
+        "r2_ci": {
+          "estimate": 0.7562595486640931,
+          "low": 0.7324028986692429,
+          "high": 0.779721737280488,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1217,
+        "hidden_dim": 32,
+        "wall_clock_sec": 24.27
+      }
+    },
+    "long_memory": {
+      "gru": {
+        "r2_ci": {
+          "estimate": 0.28332556181121615,
+          "low": 0.06185775059100713,
+          "high": 0.5102012674923753,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1171,
+        "hidden_dim": 18,
+        "wall_clock_sec": 24.81
+      },
+      "cfc": {
+        "r2_ci": {
+          "estimate": 0.806707508303225,
+          "low": 0.6177653603814542,
+          "high": 0.9645186352729798,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1233,
+        "hidden_dim": 16,
+        "wall_clock_sec": 26.41
+      },
+      "ltc": {
+        "r2_ci": {
+          "estimate": -0.030183115589898078,
+          "low": -0.044663500344031486,
+          "high": -0.01677018095855601,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1217,
+        "hidden_dim": 32,
+        "wall_clock_sec": 31.92
+      },
+      "diag_ssm": {
+        "r2_ci": {
+          "estimate": -0.03325343015603721,
+          "low": -0.048209432782023214,
+          "high": -0.0186522510938812,
+          "level": 0.95,
+          "n": 20
+        },
+        "param_count": 1217,
+        "hidden_dim": 32,
+        "wall_clock_sec": 19.94
+      }
+    }
+  },
+  "selected_backbone_per_regime": {
+    "regular_timing": "gru",
+    "irregular_async_timing": "gru",
+    "long_memory": "cfc"
+  },
+  "run_record": {
+    "timestamp_utc": "2026-12-21T14:43:07.204360+00:00",
+    "config_hash": "5590efabf10a3996470f285db6a9cb209b5215b93a32062b52bf232f95d13b4e",
+    "prereg_hash": "7a31cf26d4f7d658e7cb81f98550280a3eb70e66a13d569694a1b9839711aa99",
+    "git_commit": "83cdf890a26738deee35d99b63d9e7b58009ed27",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "hardware": {
+      "os": "Windows-10-10.0.26300-SP0",
+      "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+      "jax_devices": "cpu:cpu"
+    },
+    "library_versions": {
+      "python": "3.11.0",
+      "jax": "0.10.2",
+      "jaxlib": "0.10.2",
+      "optax": "0.2.9",
+      "equinox": "0.13.8",
+      "numpy": "2.4.6"
+    }
+  }
+}

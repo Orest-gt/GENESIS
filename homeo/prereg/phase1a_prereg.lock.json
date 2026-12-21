@@ -1,0 +1,7 @@
+{
+  "amendment_of": null,
+  "canonical_sha256": "fce076dc72337544e87ab3911e7bda0609fb45772cabdbc3e392902ab1aba1d4",
+  "file_sha256": "30ca548b5e2ab7e86ea3e6b79ec64c55f5e2b7c6c7f3ef45ff6e804d22eaca4f",
+  "locked_at_utc": "2026-12-21T14:27:21.569181+00:00",
+  "prereg_path": "phase1a_prereg.json"
+}

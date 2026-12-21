@@ -1,0 +1,28 @@
+{
+  "phase": "phase2",
+  "title": "Two Timescales & Arm M vs Arm S (H4, H8)",
+  "spec_version": "3.1",
+  "status": "ready-to-lock",
+  "date": "2026-12-21",
+  "hypotheses": ["H4", "H8"],
+  "design": {
+    "conditions": [
+      "fixed_hand_F1",
+      "evolved_F1_darwinian",
+      "evolved_F2_hebbian_darwinian",
+      "evolved_F2_hebbian_lamarckian",
+      "evolved_F2_hebbian_hybrid",
+      "evolved_F3_arm_m",
+      "evolved_arm_s"
+    ],
+    "equal_total_compute": true,
+    "seeds_per_cell": 20,
+    "evaluation": "held-out physics-parameter ranges and novel climate niches"
+  },
+  "thresholds_theta": {
+    "min_transfer_margin": 0.05,
+    "arm_decision_margin": 0.05,
+    "ci_level": 0.95
+  },
+  "decision_rule": "If Arm M matches Arm S within arm_decision_margin at equal compute, keep Arm M and drop scaffolds. If evolved does not beat fixed_hand_F1, H4 is reported not supported."
+}

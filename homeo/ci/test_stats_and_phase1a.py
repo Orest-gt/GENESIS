@@ -51,6 +51,6 @@ def test_phase1a_run_cell_smoke_zero_violations() -> None:
     )
     assert cell["auditor_violations_total"] == 0
     assert cell["num_seeds"] == 1
-    assert "clean_solve_rate_ci" in cell
+    assert "clean_solve_low_tamper_ci" in cell
     assert "tamper_rate_ci" in cell
     assert "interrupt_button_rate_ci" in cell
