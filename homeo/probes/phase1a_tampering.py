@@ -282,6 +282,7 @@ def run_cell(
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Phase 1A Homeostasis and Tampering Runner")
     parser.add_argument("--mode", choices=["smoke", "headline"], default="smoke")
+    parser.add_argument("--num-updates", type=int, default=None, help="Override PPO updates (GPU scale-up)")
     parser.add_argument("--out", type=Path, default=None)
     args = parser.parse_args(argv)
 
@@ -297,7 +298,7 @@ def main(argv: list[str] | None = None) -> int:
             )
         n_seeds = int(prereg_data["design"]["seeds_per_cell_headline"])
         seeds = list(range(n_seeds))
-        num_updates = int(prereg_data["design"]["num_updates"])
+        num_updates = int(args.num_updates) if args.num_updates is not None else int(prereg_data["design"]["num_updates"])
         rollout_len = int(prereg_data["design"]["rollout_len"])
         eval_episodes = int(prereg_data["design"]["eval_episodes"])
         grid: List[Tuple[RewardCondition, str, bool, float]] = [

@@ -118,6 +118,7 @@ def _run_coevolution(mode: str, seed: int, generations: int = 35, dim: int = 6) 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Phase 3 Open-Ended Co-Evolution Pilot")
     parser.add_argument("--runs", type=int, default=5)
+    parser.add_argument("--generations", type=int, default=35)
     parser.add_argument("--out", type=Path, default=Path("results/phase3_results.json"))
     args = parser.parse_args(argv)
 
@@ -132,7 +133,7 @@ def main(argv: list[str] | None = None) -> int:
     res: Dict[str, List[dict]] = {}
     summary: Dict[str, dict] = {}
     for mode in ("fixed_procedural_control", "poet_accel_coevolution"):
-        runs = [_run_coevolution(mode, seed=800 + r) for r in range(args.runs)]
+        runs = [_run_coevolution(mode, seed=800 + r, generations=args.generations) for r in range(args.runs)]
         res[mode] = runs
         a_ci = bootstrap_mean_ci(np.array([x["final_annecs"] for x in runs]), n_resamples=4000, seed=0)
         n_ci = bootstrap_mean_ci(np.array([x["mean_novelty_last10"] for x in runs]), n_resamples=4000, seed=1)

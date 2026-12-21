@@ -264,6 +264,8 @@ def _run_arm_m_gru(
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Phase 1B Continual Learning Benchmark")
     parser.add_argument("--seeds", type=int, default=20)
+    parser.add_argument("--regimes", type=int, default=6)
+    parser.add_argument("--steps-per-regime", type=int, default=40)
     parser.add_argument("--out", type=Path, default=Path("results/phase1b_results.json"))
     args = parser.parse_args(argv)
 
@@ -290,9 +292,15 @@ def main(argv: list[str] | None = None) -> int:
     for cond in conditions:
         t0 = time.perf_counter()
         if cond == "recurrent_only_arm_m":
-            rows = [_run_arm_m_gru(s, cfg) for s in range(args.seeds)]
+            rows = [
+                _run_arm_m_gru(s, cfg, num_regimes=args.regimes, steps_per_regime=args.steps_per_regime)
+                for s in range(args.seeds)
+            ]
         else:
-            rows = [_run_mlp_condition(s, cond, cfg) for s in range(args.seeds)]
+            rows = [
+                _run_mlp_condition(s, cond, cfg, num_regimes=args.regimes, steps_per_regime=args.steps_per_regime)
+                for s in range(args.seeds)
+            ]
         raw[cond] = rows
         wall = time.perf_counter() - t0
         entry = {"wall_clock_sec": round(wall, 2), "n_seeds": args.seeds}
