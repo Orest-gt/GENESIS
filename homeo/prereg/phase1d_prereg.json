@@ -1,0 +1,18 @@
+{
+  "phase": "phase1d",
+  "title": "Adversarial Conservation Exploit Hunt",
+  "spec_version": "3.1",
+  "status": "draft-pending-review-and-lock",
+  "date": "2026-12-21",
+  "hypotheses": ["H1"],
+  "design": {
+    "objective": "Evolve/search action sequences rewarded solely for breaking conservation invariants or creating unbooked resources.",
+    "fix_policy": "Patch every exploit discovered, add regression test to homeo/ci/, and re-run hunt budget."
+  },
+  "thresholds_theta": {
+    "search_budget_env_steps": 1000000,
+    "num_independent_runs": 5,
+    "allowed_new_exploits": 0
+  },
+  "gate": "Zero new conservation/duplication exploits found within the pre-registered search budget."
+}

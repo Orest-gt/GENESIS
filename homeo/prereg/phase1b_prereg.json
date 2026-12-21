@@ -1,0 +1,36 @@
+{
+  "phase": "phase1b",
+  "title": "Continual Learning Stack (H2)",
+  "spec_version": "3.1",
+  "status": "draft-pending-review-and-lock",
+  "date": "2026-12-21",
+  "hypotheses": ["H2"],
+  "design": {
+    "conditions": [
+      "plain_backprop",
+      "plus_reinit",
+      "plus_consolidation",
+      "plus_replay",
+      "full_controller_arm_s",
+      "recurrent_only_arm_m"
+    ],
+    "equal_compute": true,
+    "seeds_per_cell_headline": 20,
+    "stream_structure": "Calibrated long sequence of regime shifts where plain_backprop measurably loses plasticity (rising dead_unit_fraction, falling effective_feature_rank)."
+  },
+  "metrics": [
+    "late_probe_learning_speed",
+    "early_probe_retention",
+    "dead_unit_fraction",
+    "effective_feature_rank"
+  ],
+  "thresholds_theta": {
+    "min_seeds_per_cell": 20,
+    "min_late_speed_gain": 0.1,
+    "min_retention_gain": 0.1,
+    "ci_level": 0.95,
+    "ci_must_exclude_zero": true
+  },
+  "gate": "Full controller (Arm S) beats plain_backprop on both late-probe learning speed and early-probe retention by >= thresholds_theta margins with 95% CIs excluding zero.",
+  "kill_or_pivot": "If Arm S does not beat plain_backprop on both axes, report H2 as falsified and keep only components validated by ablation."
+}

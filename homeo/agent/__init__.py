@@ -12,11 +12,29 @@ from homeo.agent.policies import (
     random_action,
     update_value_net_step,
 )
+from homeo.agent.recurrent_ppo import (
+    PPOConfig,
+    RecurrentActorCritic,
+    RolloutBatch,
+    compute_masked_gae,
+    compute_recurrent_ppo_loss,
+    make_ppo_optimizer,
+    ppo_update_step,
+    sample_categorical_action,
+)
 
 __all__ = [
+    "PPOConfig",
+    "RecurrentActorCritic",
+    "RolloutBatch",
     "SimpleValueNet",
+    "compute_masked_gae",
     "compute_masked_td_loss",
+    "compute_recurrent_ppo_loss",
     "filter_interrupted_mask",
+    "make_ppo_optimizer",
+    "ppo_update_step",
     "random_action",
+    "sample_categorical_action",
     "update_value_net_step",
 ]

@@ -1,0 +1,21 @@
+{
+  "phase": "phase1c",
+  "title": "Backbone Ablation (H3)",
+  "spec_version": "3.1",
+  "status": "draft-pending-review-and-lock",
+  "date": "2026-12-21",
+  "hypotheses": ["H3"],
+  "design": {
+    "backbones": ["cfc", "ltc", "gru", "diag_ssm", "optional_small_transformer"],
+    "matching": "matched parameter count and matched FLOPs per step",
+    "task_families": ["regular_timing", "irregular_async_timing", "long_memory"],
+    "seeds_per_cell_headline": 20
+  },
+  "metrics": ["task_score", "sample_efficiency", "wall_clock_per_step", "flops_per_step"],
+  "thresholds_theta": {
+    "min_seeds_per_cell": 20,
+    "non_inferiority_margin": 0.05,
+    "ci_level": 0.95
+  },
+  "gate": "Selection gate only: choose best backbone per regime. Demote continuous-time models (CfC/LTC) to optional if not at least non-inferior anywhere."
+}
